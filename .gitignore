@@ -1,0 +1,37 @@
+# Build directories
+build/
+cmake-build-debug/
+cmake-build-release/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Binaries
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+
+# Output files
+*.png
+*.jpg
+*.jpeg
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Misc
+*.tmp
+CMakeLists.txt.user
